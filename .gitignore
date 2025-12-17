@@ -1,0 +1,12 @@
+# Entorno virtual (La carpeta pesada que no queremos en Git)
+.venv/
+env/
+venv/
+ENV/
+
+# Python cache (Archivos que Python crea para correr rápido)
+__pycache__/
+*.pyc
+
+# IDEs (Configuraciones de VS Code)
+.vscode/
